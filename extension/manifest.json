@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "ScrollLock",
+  "version": "1.0",
+  "description": "A focus timer that temporarily blocks selected websites.",
+  "permissions": ["storage", "tabs", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "timer.html"
+  }
+}
